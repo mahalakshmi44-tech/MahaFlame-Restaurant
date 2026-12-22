@@ -1,11 +1,9 @@
 /**
- * @license
- * SPDX-License-Identifier: Apache-2.0
+ * MahaFlame Restaurant - Static Data Store
+ * Converted to pure JavaScript (ES6+)
  */
 
-import { MenuItem, GuestProfile } from './types';
-
-export const MENU_ITEMS: MenuItem[] = [
+const MENU_ITEMS = [
   {
     id: 'mutton-biryani',
     name: 'Mutton Biryani',
@@ -67,7 +65,7 @@ export const MENU_ITEMS: MenuItem[] = [
     tag: 'Wood Fired'
   },
   {
-    id: 'Royal-dal-makhani',
+    id: 'royal-dal-makhani',
     name: 'Royal Dal Makhani',
     description: 'Slow-cooked black lentils overnight with rich white butter and farm-fresh cream.',
     price: 350,
@@ -108,34 +106,30 @@ export const MENU_ITEMS: MenuItem[] = [
   }
 ];
 
-export const SPECIAL_OFFERS = [
+const SPECIAL_OFFERS = [
   {
     id: 'combo',
     title: 'Weekend Family Combo',
     description: 'A grand feast for four, featuring our signature starters and main course platters.',
     action: 'CLAIM OFFER',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAQ2a527yty69KHUejJNmHovlzPuZtViRxZOhxzwCnKQh6N6IJ8IXXWLpRI1qUDXXbCRcw6QHGHRenYfacWHHz1rAXAr2KYAhBuafB62Whp6PJE4OAsTCYgAX5yHnWlZ3cQuA3G-u2FYLA278UuIzlPYrwNfs99ewIuTkHH6H8S4KKyFwCezQHghQtErf63aqI84rWqzeIaN4zjuXDl0d-WObFAhmpoMktRWVxNiJSJjQbKuyCDUUVPZlj9JPym18QdHjEjDdBci0g',
-    span: 'md:col-span-8'
+    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAQ2a527yty69KHUejJNmHovlzPuZtViRxZOhxzwCnKQh6N6IJ8IXXWLpRI1qUDXXbCRcw6QHGHRenYfacWHHz1rAXAr2KYAhBuafB62Whp6PJE4OAsTCYgAX5yHnWlZ3cQuA3G-u2FYLA278UuIzlPYrwNfs99ewIuTkHH6H8S4KKyFwCezQHghQtErf63aqI84rWqzeIaN4zjuXDl0d-WObFAhmpoMktRWVxNiJSJjQbKuyCDUUVPZlj9JPym18QdHjEjDdBci0g'
   },
   {
     id: 'pizza-deal',
     title: 'Buy 2 Pizzas Get 1 Free',
     description: 'Authentic tandoori-fired fusion pizzas.',
-    action: 'LIMITED OFFER',
-    icon: 'pizza',
-    span: 'md:col-span-4'
+    action: 'LIMITED'
   },
   {
     id: 'family-discount',
     title: '15% Discount on Family Meals',
     description: 'Weekday special for groups of 6 and above.',
     action: 'BOOK NOW',
-    badge: '15%',
-    span: 'md:col-span-4'
+    badge: '15%'
   }
 ];
 
-export const CUSTOMER_REVIEWS = [
+const CUSTOMER_REVIEWS = [
   {
     id: 'review-1',
     author: 'RAJESH KUMAR',
@@ -148,7 +142,7 @@ export const CUSTOMER_REVIEWS = [
     author: 'PRIYA SHARMA',
     role: 'Local Resident',
     rating: 5,
-    text: 'Royal Spice is our go-to for family celebrations. The service is impeccable and the Butter Chicken is the best in the city!'
+    text: 'MahaFlame is our go-to for family celebrations. The service is impeccable and the Butter Chicken is the best in the city!'
   },
   {
     id: 'review-3',
@@ -159,7 +153,7 @@ export const CUSTOMER_REVIEWS = [
   }
 ];
 
-export const INITIAL_GUEST_PROFILES: GuestProfile[] = [
+const INITIAL_GUEST_PROFILES = [
   {
     id: 'guest-1',
     name: 'Aravind Swamy',
@@ -173,7 +167,7 @@ export const INITIAL_GUEST_PROFILES: GuestProfile[] = [
     id: 'guest-2',
     name: 'Meenakshi Sundaram',
     email: 'meera.s@heritage.in',
-    bio: 'Interior designer obsessed with classical aesthetics and temple town food cultures. Stunned by the heritage look and the Dal Makhani at Royal Spice.',
+    bio: 'Interior designer obsessed with classical aesthetics and temple town food cultures. Stunned by the heritage look and the Dal Makhani at MahaFlame.',
     favoriteDish: 'Royal Dal Makhani',
     avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=200',
     joinedDate: '2026-05-24'
@@ -189,7 +183,7 @@ export const INITIAL_GUEST_PROFILES: GuestProfile[] = [
   }
 ];
 
-export const FREQUENTLY_ASKED_QUESTIONS = [
+const FREQUENTLY_ASKED_QUESTIONS = [
   {
     question: 'Do you offer home delivery?',
     answer: 'Yes, we offer home delivery within a 7km radius of our Chennai location. You can select items from the menu, place your order, and enjoy our gourmet spreads from 11:30 AM to 10:30 PM.'
@@ -200,10 +194,18 @@ export const FREQUENTLY_ASKED_QUESTIONS = [
   },
   {
     question: 'What are the vegetarian options?',
-    answer: 'Royal Spice offers an extensive range of dedicated vegetarian specialties, including Paneer Butter Masala, Royal Dal Makhani, and tandoori-fired specialties, prepared in strict separation from meat dishes.'
+    answer: 'MahaFlame offers an extensive range of dedicated vegetarian specialties, including Paneer Butter Masala, Royal Dal Makhani, and tandoori-fired specialties, prepared in strict separation from meat dishes.'
   },
   {
     question: 'Can you host private parties?',
     answer: 'Absolutely! Our heritage dining hall accommodates up to 40 guests for exclusive birthday celebrations, traditional milestones, or corporate events with custom curated menus.'
   }
+];
+
+const RESTAURANT_SERVICES = [
+  { label: 'Dine-In', icon: '🍽️' },
+  { label: 'Takeaway', icon: '🛍️' },
+  { label: 'Home Delivery', icon: '🛵' },
+  { label: 'Family Dining', icon: '👨‍👩‍👧‍👦' },
+  { label: 'Private Events', icon: '🎉' }
 ];
